@@ -1,0 +1,58 @@
+
+# =========================
+# Dataset
+# =========================
+data/
+dataset/
+Tweets.csv
+*.csv
+
+# =========================
+# Model Checkpoints
+# =========================
+saved_distilbert/
+distilbert_results/
+distilbert_weighted_results/
+saved_model/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# =========================
+# Python Cache
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Virtual Environment
+# =========================
+venv/
+.venv/
+env/
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Operating System
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Logs and Temporary Files
+# =========================
+*.log
+*.tmp
